@@ -46,6 +46,7 @@ def initialise_llm() -> Groq:
     model=LLM_MODEL,
     max_tokens=LLM_MAX_NEW_TOKENS,
     temperature=LLM_TEMPERATURE,
+    context_window=131072,
     additional_kwargs={
         "reasoning_effort": LLM_REASONING_EFFORT,
     },

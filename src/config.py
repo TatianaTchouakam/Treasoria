@@ -11,7 +11,7 @@ from pathlib import Path
 LLM_MODEL: str = "openai/gpt-oss-20b"
 
 # Maximum number of new tokens the LLM can generate
-LLM_MAX_NEW_TOKENS: int = 1200
+LLM_MAX_NEW_TOKENS: int = 8000
 
 # Controls randomness:
 # a low value produces stable and predictable responses
